@@ -14,7 +14,7 @@ node_modules
 **/.yarn/*state*
 
 # Generated dirs
-dist
+# dist — committed for git-hosted installs
 
 # Nuxt
 .nuxt
